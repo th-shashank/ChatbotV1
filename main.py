@@ -17,5 +17,3 @@ while True:
     print("JAVIS : \t",response)
     
     save_message(usermessage,response)
-    
-    
