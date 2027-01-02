@@ -14,7 +14,7 @@ def process_commands(usermessage):
     elif usermessage == "help":
         return commands
     elif usermessage == "exit":
-        return None
+        return "good bye"
     elif usermessage == "count":
         return len(commands)
     else:
